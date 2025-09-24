@@ -32,6 +32,8 @@ const sendEvent = (type: string, data: Data) => {
 };
 ```
 
+[完整代码地址](https://github.com/Iwouldliketobeapig/eventsource-demo/blob/master/pages/api/sse/test.ts)
+
 ### 前端
 
 前端使用 EventSource 来实现 sse 接受数据
@@ -71,5 +73,8 @@ eventSource.addEventListener("open", (event) => {
 });
 ```
 
+[完整代码地址](https://github.com/Iwouldliketobeapig/eventsource-demo/tree/master/pages/sse)
+
 [eventsource 文档](https://developer.mozilla.org/zh-CN/docs/Web/API/EventSource)
+[完整 demo 地址](https://github.com/Iwouldliketobeapig/eventsource-demo)
 [开发中遇到的一些坑](https://zhuanlan.zhihu.com/p/705860355)
